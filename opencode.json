@@ -1,0 +1,9 @@
+{
+  "$schema": "https://opencode.ai/config.schema.json",
+  "provider": {
+    "type": "openai",
+    "endpoint": "http://localhost:11434/v1",
+    "apiKey": "ollama",
+    "model": "qwen3:8b"
+  }
+}
